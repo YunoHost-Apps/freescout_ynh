@@ -7,7 +7,7 @@ name = "FreeScout"
 description.en = "Help desk & shared mailbox"
 description.fr = "Service d'assistance et boîte aux lettres partagée"
 
-version = "1.8.254~ynh1"
+version = "1.8.255~ynh1"
 
 maintainers = []
 
@@ -50,8 +50,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/freescout-helpdesk/freescout/archive/refs/tags/1.8.254.tar.gz"
-    sha256 = "9bbaa46a9c67d353a27059b4a9c17bdf68861bcabdc011addc67554b2c87731e"
+    url = "https://github.com/freescout-helpdesk/freescout/archive/refs/tags/1.8.255.tar.gz"
+    sha256 = "20a7beda5af425bc3fbc36d74ff4ecde15b4c183be77988036e1a63569042dc8"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
